@@ -4,7 +4,7 @@ The Wild Oasis is a responsive internal dashboard for running a cabin booking bu
 
 ## Live Demo
 
-[Open the deployed app](booking-cabins.vercel.app/)
+[Open the deployed app](https://booking-cabins.vercel.app/)
 
 ## What It Does
 
@@ -112,7 +112,7 @@ src/
 
 ## Deployment
 
-The app is deployed on Netlify. The SPA redirect configuration in `public/_redirects` makes direct visits to client-side routes resolve to `index.html`.
+The app is deployed on Vercel. Its SPA routing configuration ensures direct visits to client-side routes resolve to `index.html`.
 
 ## Author
 
